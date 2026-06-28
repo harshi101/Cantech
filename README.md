@@ -53,20 +53,21 @@ CanTech/
 ├── frontend/
 │   ├── index.html
 │   ├── styles.css
+│   ├── rating.html
+│   ├── rating.js
 │   └── images/
-├── backend/
-│   ├── db.php
-│   ├── login.php
-│   ├── register.php
-│   ├── feedback.php
-│   └── admin/
+├──  backend/
+│   ├── Django Project
+│   ├── Admin Panel
+│   ├── Models
+│   ├── Views
+│   └── Templates
 ├── database/
 │   └── cantech.sql
 ├── assets/
 ├── README.md
 ```
 
----
 
 ## 🚀 Features Implemented
 
