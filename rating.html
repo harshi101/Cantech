@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <title>Cantech</title>
+  <link rel="stylesheet" href="rating.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <h1>Welcome to Cantech</h1>
+    <p>In the recipe for success, feedback is the secret ingredient!</p>
+  </header>
+
+  <section class="cards-container">
+    <div class="card">
+      <img src="images/Gobi Fried Rice.jpeg" alt="Gobi Fried Rice" class="dish-photo">
+      <div class="card-content">
+        <h2>Gobi Fried Rice</h2>
+        <p>Spicy stir-fried rice tossed with crispy gobi florets and crunchy veggies.</p>
+        <div class="rating">
+          ⭐⭐⭐⭐☆ <span>4.2</span>
+          <a href="#" class="reviews">(30 Reviews)</a>
+        </div>
+        <button class="rate-button" onclick="openModal('Gobi Fried Rice')">Rate & Review</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images\Parota.jpeg" alt="Parota" class="dish-photo">
+      <div class="card-content">
+        <h2>Parota</h2>
+        <p>Parota with layers of refined flour served with channa.</p>
+        <div class="rating">
+          ⭐⭐⭐☆ <span>3.8</span>
+          <a href="#" class="reviews">(25 Reviews)</a>
+        </div>
+        <button class="rate-button" onclick="openModal('Parota')">Rate & Review</button>
+      </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Veg Fried Rice.jpeg" alt="Veg Fried Rice" class="dish-photo">
+        <div class="card-content">
+          <h2>Veg Fried Rice</h2>
+          <p>Flavorful stir-fried dish made with rice, mixed vegetables, soy sauce and aromatic spices.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>4.0</span>
+            <a href="#" class="reviews">(32 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Veg Fried Rice')">Rate & Review</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Chola Poori.jpeg" alt="Chola Poori" class="dish-photo">
+        <div class="card-content">
+          <h2>Chola Poori</h2>
+          <p>Traditional Indian combo of soft, crispy poori paired with a flavorful, spiced chickpea curry.</p>
+          <div class="rating">
+            ⭐⭐⭐☆ <span>3.2</span>
+            <a href="#" class="reviews">(22 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Chola Poori')">Rate & Review</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Veg Noodles.jpeg" alt="Veg Noodles" class="dish-photo">
+        <div class="card-content">
+          <h2>Veg Noodles</h2>
+          <p>Stir-fried noodles tossed with colorful vegetables, savory sauces and aromatic spices.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>3.8</span>
+            <a href="#" class="reviews">(28 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Veg Noodles')">Rate & Review</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Gobi Noodles.jpeg" alt="Gobi Noodles" class="dish-photo">
+        <div class="card-content">
+          <h2>Gobi Noodles</h2>
+          <p>Spicy, flavorful stir-fry of noodles mixed with crispy fried cauliflower and vibrant vegetables.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>4.2</span>
+            <a href="#" class="reviews">(20 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Gobi Noodles')">Rate & Review</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Veg Pasta.jpeg" alt="Veg Pasta" class="dish-photo">
+        <div class="card-content">
+          <h2>Veg Pasta</h2>
+          <p>Delicious dish made with pasta tossed in a rich sauce, loaded with vegetables and herbs.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>3.5</span>
+            <a href="#" class="reviews">(24 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Veg Pasta')">Rate & Review</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Chapathi.jpeg" alt="Chapathi" class="dish-photo">
+        <div class="card-content">
+          <h2>Chapathi</h2>
+          <p>Soft, thin Indian flatbread made from whole wheat flour pairing with curries.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>3.4</span>
+            <a href="#" class="reviews">(23 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Chapathi')">Rate & Review</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Sambar Rice.jpeg" alt="Sambar Rice" class="dish-photo">
+        <div class="card-content">
+          <h2>Sambar Rice</h2>
+          <p>South Indian dish where cooked rice is mixed with spicy, tangy vegetable stew.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>4.3</span>
+            <a href="#" class="reviews">(23 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Sambar Rice')">Rate & Review</button>
+        </div>
+    </div>
+    
+    <div class="card">
+        <img src="images/Ghee Roast.jpeg" alt="Ghee Roast" class="dish-photo">
+        <div class="card-content">
+          <h2>Ghee Roast</h2>
+          <p>Crispy, golden dosa richly roasted in aromatic, flavorful ghee.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>4.0</span>
+            <a href="#" class="reviews">(32 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Ghee Roast')">Rate & Review</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Chilli Parota.jpeg" alt="Chilly Parota" class="dish-photo">
+        <div class="card-content">
+          <h2>Chilly Parota</h2>
+          <p>Spicy, flavorful dish made by tossing fried parota pieces with onions, peppers and a chili-based sauce.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>4.1</span>
+            <a href="#" class="reviews">(26 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Chilly Parota')">Rate & Review</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/French Fries.jpeg" alt="French Fries" class="dish-photo">
+        <div class="card-content">
+          <h2>French Fries</h2>
+          <p>Crispy, golden potato sticks lightly salted.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>4.1</span>
+            <a href="#" class="reviews">(31 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('French Fries')">Rate & Review</button>
+        </div>
+    </div>
+    
+    <div class="card">
+        <img src="images/Butter Milk.jpeg" alt="Butter Milk" class="dish-photo">
+        <div class="card-content">
+          <h2>Butter Milk</h2>
+          <p>Refreshing drink made from curd seasoned lightly with spices.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>4.0</span>
+            <a href="#" class="reviews">(29 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Butter Milk')">Rate & Review</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Lemon Soda.jpeg" alt="Lemon Soda" class="dish-photo">
+        <div class="card-content">
+          <h2>Lemon Soda</h2>
+          <p>Fizzy, refreshing drink made with fresh lemon juice, soda water and a dash of salt.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>3.8</span>
+            <a href="#" class="reviews">(30 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Lemon Soda')">Rate & Review</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Samosa.jpeg" alt="Samosa" class="dish-photo">
+        <div class="card-content">
+          <h2>Samosa</h2>
+          <p>Crispy, golden pastry filled with a spiced mixture of potatoes, peas and herbs.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>3.5</span>
+            <a href="#" class="reviews">(25 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Samosa')">Rate & Review</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Pani Poori.jpeg" alt="Pani Poori" class="dish-photo">
+        <div class="card-content">
+          <h2>Pani Poori</h2>
+          <p>Crispy hollow puris filled with spicy, tangy flavored water and potatoes.</p>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>3.9</span>
+            <a href="#" class="reviews">(29 Reviews)</a>
+          </div>
+          <button class="rate-button" onclick="openModal('Pani Poori')">Rate & Review</button>
+        </div>
+    </div>
+
+    <div class="card">
+      <img src="images/Veg Puffs.jpeg" alt="Veg Puffs" class="dish-photo">
+      <div class="card-content">
+        <h2>Veg Puffs</h2>
+        <p>Flaky, golden pastries stuffed with a spicy, savory mix of vegetables.</p>
+        <div class="rating">
+          ⭐⭐⭐☆ <span>3.2</span>
+          <a href="#" class="reviews">(22 Reviews)</a>
+        </div>
+        <button class="rate-button" onclick="openModal('Veg Puffs')">Rate & Review</button>
+      </div>
+    </div>
+
+
+    <div class="card">
+      <img src="images/Browine.jpeg" alt="Browine Cake" class="dish-photo">
+      <div class="card-content">
+        <h2>Browine Cake</h2>
+        <p>Fusion of moist cake and gooey brownie, packed with deep chocolate flavor.</p>
+        <div class="rating">
+          ⭐⭐⭐⭐☆ <span>4.3</span>
+          <a href="#" class="reviews">(37 Reviews)</a>
+        </div>
+        <button class="rate-button" onclick="openModal('Browine Cake')">Rate & Review</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/Birthday Cake.jpeg" alt="Birthday Cake" class="dish-photo">
+      <div class="card-content">
+        <h2>Birthday Cake</h2>
+        <p>Sweet, festive dessert, often layered and frosted, made to celebrate special moments with joy and flavor.</p>
+        <div class="rating">
+          ⭐⭐⭐⭐☆ <span>4.4</span>
+          <a href="#" class="reviews">(36 Reviews)</a>
+        </div>
+        <button class="rate-button" onclick="openModal('Birthday Cake')">Rate & Review</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2 id="modal-title">Rate:</h2>
+      <p id="modal-description">Share your experience! Your feedback helps improve the canteen!</p>
+
+      <label>Your Rating</label>
+      <div class="stars" id="star-rating">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+
+      <label>Your Feedback</label>
+      <textarea placeholder="Tell us what you think..."></textarea>
+
+      <button class="submit-button">Submit Feedback</button>
+    </div>
+  </div>
+
+  <script src="rating.js"></script>
+</body>
+</html>
